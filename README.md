@@ -1,4 +1,4 @@
-# ConvNeXt-UNet Code
+# Segmentation Paper Code
 
 This repository contains the training and inference pipeline used for our segmentation paper. It features a UNet with a ConvNeXt backbone for multi-class image segmentation of tomography datasets.
 
@@ -16,8 +16,8 @@ This repository contains the training and inference pipeline used for our segmen
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/pradyumnae/segmentation-paper-code.git
-   cd segmentation-paper-code
+   git clone https://github.com/pradyumnae/convnext-unet-segmentation.git
+   cd convnext-unet-segmentation
    ```
    *Note: Since the model weights are stored via Git LFS, ensure you have [Git LFS installed](https://git-lfs.com/) before cloning, or run `git lfs pull` afterward.*
 
@@ -48,7 +48,9 @@ When running the inference pipeline, the code exports multi-class masks as both 
 
 ## Citation
 
-If you use this code in your research, please cite our corresponding paper.
+If you use this code in your research, please cite our corresponding paper:
+
+```bibtex
 @misc{elavarthi2026reconstructioninterpretationzerosetupmultiphase,
       title={From Reconstruction to Interpretation: Zero-Setup Multi-Phase Segmentation of X-ray Tomography Data}, 
       author={Pradyumna Elavarthi and Arun J. Bhattacharjee and Harrison Lisabeth and Anca Ralescu and Petrus H. Zwart and Dilworth Parkinson and Elizabeth G. Clark},
@@ -58,3 +60,4 @@ If you use this code in your research, please cite our corresponding paper.
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2607.12175}, 
 }
+```
