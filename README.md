@@ -49,3 +49,12 @@ When running the inference pipeline, the code exports multi-class masks as both 
 ## Citation
 
 If you use this code in your research, please cite our corresponding paper.
+@misc{elavarthi2026reconstructioninterpretationzerosetupmultiphase,
+      title={From Reconstruction to Interpretation: Zero-Setup Multi-Phase Segmentation of X-ray Tomography Data}, 
+      author={Pradyumna Elavarthi and Arun J. Bhattacharjee and Harrison Lisabeth and Anca Ralescu and Petrus H. Zwart and Dilworth Parkinson and Elizabeth G. Clark},
+      year={2026},
+      eprint={2607.12175},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2607.12175}, 
+}
