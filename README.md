@@ -1,4 +1,4 @@
-# Segmentation Paper Code
+# ConvNeXt-UNet Code
 
 This repository contains the training and inference pipeline used for our segmentation paper. It features a UNet with a ConvNeXt backbone for multi-class image segmentation of tomography datasets.
 
